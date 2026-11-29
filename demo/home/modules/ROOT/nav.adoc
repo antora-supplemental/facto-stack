@@ -4,3 +4,4 @@
 * xref:soft-nav.adoc[SoftNav]
 * xref:contrast-check-ci.adoc[Contrast check in CI]
 * xref:changelog:index.adoc[Changelog]
+* xref:screenshots.adoc[Screenshots]
