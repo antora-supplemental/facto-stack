@@ -56,10 +56,10 @@ antora:
         exempted: summary                    # exempted findings as info lines: summary (default), all, none
         defaultSuppressions: true            # false drops Facto's reviewed suppressions
         requireBrowser: false                # default: true when CI is set
-        engine: auto                         # view-check when the binary is on PATH / VIEW_CHECK_BIN, else builtin
-        # viewCheckBin, viewCheckProfiles    # optional; VIEW_CHECK_BIN and VIEW_CHECK_PROFILES also work
+        engine: auto                         # ui-check when the binary is on PATH / UI_CHECK_BIN, else builtin
+        # uiCheckBin, uiCheckProfiles        # optional; UI_CHECK_BIN and UI_CHECK_PROFILES also work
         # exceptions: site-waivers.kdl       # extra native KDL waivers (repeatable)
-        # includeAdvisory: true              # include view-check advisory (info) findings
+        # includeAdvisory: true              # include ui-check advisory (info) findings
 ----
 
 Turn it off with `contrastCheck: false` (or `enabled: false`).
@@ -69,10 +69,10 @@ A practical rollout for a site that wants a stricter gate: keep the default unti
 
 === Policy engine and the four-tier ledger
 
-When `@antora-supplemental/contrast-check` 0.5.0 or later is installed, Facto can evaluate the collected measurements with https://github.com/dev-centr/view-check[`dev-centr/view-check`] instead of the built-in checker.
-The default is `engine: auto`: if a `view-check` binary is on `PATH` (or `VIEW_CHECK_BIN` / `contrastCheck.viewCheckBin` is set), Facto uses it; otherwise it keeps the built-in checker, so CI stays green until a published `view-check` release is installed.
+When `@antora-supplemental/contrast-check` 0.5.0 or later is installed, Facto can evaluate the collected measurements with the https://github.com/dev-centr/view-check[`ui-check`] CLI instead of the built-in checker (the GitHub repo is still `dev-centr/view-check` until that rename is published).
+The default is `engine: auto`: if a `ui-check` binary is on `PATH` (or `UI_CHECK_BIN` / `contrastCheck.uiCheckBin` is set), Facto uses it; otherwise it keeps the built-in checker, so CI stays green until a published `ui-check` release is installed. Legacy `VIEW_CHECK_BIN` / `contrastCheck.viewCheckBin` and `engine: view-check` still work.
 
-`view-check` uses a four-tier KDL profile ledger. A waiver clears any tier.
+`ui-check` uses a four-tier KDL profile ledger. A waiver clears any tier.
 
 [cols="1,1,2"]
 |===
@@ -86,13 +86,13 @@ The default is `engine: auto`: if a `view-check` binary is on `PATH` (or `VIEW_C
 
 Waivers are native KDL `--exceptions` files. Facto layers:
 
-* `lib/contrast-check.suppress.json` -- the reviewed default suppressions. contrast-check 0.5.0 bridges them to KDL when the engine is `view-check`. `lib/contrast-check.exceptions.kdl` is the same list in native KDL, for sites that want to pass it themselves (set `defaultSuppressions: false` first so the same id is not waived twice).
+* `lib/contrast-check.suppress.json` -- the reviewed default suppressions. contrast-check 0.5.0 bridges them to KDL when the engine is `ui-check`. `lib/contrast-check.exceptions.kdl` is the same list in native KDL, for sites that want to pass it themselves (set `defaultSuppressions: false` first so the same id is not waived twice).
 * `lib/contrast-check.legacy-light.kdl` -- when `failScope` is `dark-and-states` (the default): `waive "*" mode="light" state="default"`. Light-mode static findings are exempted rather than left as unexempted report-only findings. Dark mode and dynamic states still block. Set `failScope: all` to drop this waiver.
 * Per-site `contrastCheck.exceptions` and any `contrastCheck.suppress` file whose name ends in `.kdl`.
 
-Existing JSON/YAML `contrast-check.suppress.json` files keep working: contrast-check 0.5.0 bridges them to KDL when the engine is `view-check`.
+Existing JSON/YAML `contrast-check.suppress.json` files keep working: contrast-check 0.5.0 bridges them to KDL when the engine is `ui-check`.
 
-Two `web.kdl` rules are currently in the `broken` tier (`link-not-distinct` and `near-identical-colors`). The built-in checker treated both as warnings, so turning `view-check` on can fail a site that was clean under the builtin engine. Token-pair failures move the other way (`quality` / warning unless `failOn: warning`).
+`link-not-distinct` and `near-identical-colors` are in the `quality` tier, so they are warnings under the default `failOn: error` and fail only with `failOn: warning` / `--strict`, matching the built-in checker. Token-pair failures are also `quality` (`token-pair-drift`).
 
 === GitHub Actions
 
