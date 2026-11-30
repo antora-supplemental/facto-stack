@@ -1,0 +1,3 @@
+exceptions {
+    waive "contrast-aa" id="facto-search-input-boundary" node="#search-input" expires="2027-01-31" reason="The Valentus search compound draws the field boundary on .valentus-search-compound, not on #search-input; its rim (#acced2 light, #3a4454 dark) is under 3:1 and changing it alters light mode. Follow-up: raise the rim in antora-search-chat."
+}

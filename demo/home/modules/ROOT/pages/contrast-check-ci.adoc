@@ -5,7 +5,7 @@
 :page-doc-type: how-to
 :page-orig-author: Ryan Johnson
 :page-last-author: Cursor agent on behalf of Ryan Johnson
-:page-last-edited: 2026-10-27
+:page-last-edited: 2026-11-29
 :page-keywords: contrast-check, accessibility, wcag, color scheme, dark mode, search, ci, github actions, gitlab ci
 :cc-tag: contrast-check-v0.3.1
 :url-cc-repo: https://github.com/antora-supplemental/antora-ui-chassis
@@ -56,12 +56,43 @@ antora:
         exempted: summary                    # exempted findings as info lines: summary (default), all, none
         defaultSuppressions: true            # false drops Facto's reviewed suppressions
         requireBrowser: false                # default: true when CI is set
+        engine: auto                         # view-check when the binary is on PATH / VIEW_CHECK_BIN, else builtin
+        # viewCheckBin, viewCheckProfiles    # optional; VIEW_CHECK_BIN and VIEW_CHECK_PROFILES also work
+        # exceptions: site-waivers.kdl       # extra native KDL waivers (repeatable)
+        # includeAdvisory: true              # include view-check advisory (info) findings
 ----
 
 Turn it off with `contrastCheck: false` (or `enabled: false`).
 Environment overrides: `FACTO_CONTRAST_CHECK=0` skips the check, `FACTO_CONTRAST_CHECK_FAIL_ON` sets `failOn` and `FACTO_CONTRAST_CHECK_FAIL_SCOPE` sets `failScope`.
 
 A practical rollout for a site that wants a stricter gate: keep the default until dark mode is clean, then set `failScope: all`, and move to `failOn: warning` only if near misses should fail too.
+
+=== Policy engine and the four-tier ledger
+
+When `@antora-supplemental/contrast-check` 0.5.0 or later is installed, Facto can evaluate the collected measurements with https://github.com/dev-centr/view-check[`dev-centr/view-check`] instead of the built-in checker.
+The default is `engine: auto`: if a `view-check` binary is on `PATH` (or `VIEW_CHECK_BIN` / `contrastCheck.viewCheckBin` is set), Facto uses it; otherwise it keeps the built-in checker, so CI stays green until a published `view-check` release is installed.
+
+`view-check` uses a four-tier KDL profile ledger. A waiver clears any tier.
+
+[cols="1,1,2"]
+|===
+|Tier |Label |Facto default
+
+|`broken` |`error` |Fails the build (in `failScope`) unless waived.
+|`standard` |`required` |Fails the build (in `failScope`) unless waived.
+|`quality` |`warning` |Reported only, unless `failOn: warning` / `--strict`.
+|`advisory` |`info` |Reported only when `includeAdvisory: true`. Never fails the build.
+|===
+
+Waivers are native KDL `--exceptions` files. Facto layers:
+
+* `lib/contrast-check.suppress.json` -- the reviewed default suppressions. contrast-check 0.5.0 bridges them to KDL when the engine is `view-check`. `lib/contrast-check.exceptions.kdl` is the same list in native KDL, for sites that want to pass it themselves (set `defaultSuppressions: false` first so the same id is not waived twice).
+* `lib/contrast-check.legacy-light.kdl` -- when `failScope` is `dark-and-states` (the default): `waive "*" mode="light" state="default"`. Light-mode static findings are exempted rather than left as unexempted report-only findings. Dark mode and dynamic states still block. Set `failScope: all` to drop this waiver.
+* Per-site `contrastCheck.exceptions` and any `contrastCheck.suppress` file whose name ends in `.kdl`.
+
+Existing JSON/YAML `contrast-check.suppress.json` files keep working: contrast-check 0.5.0 bridges them to KDL when the engine is `view-check`.
+
+Two `web.kdl` rules are currently in the `broken` tier (`link-not-distinct` and `near-identical-colors`). The built-in checker treated both as warnings, so turning `view-check` on can fail a site that was clean under the builtin engine. Token-pair failures move the other way (`quality` / warning unless `failOn: warning`).
 
 === GitHub Actions
 
@@ -221,3 +252,5 @@ Facto 0.5.1 no longer expands navigation, images, theme, UI or preprocessor edit
 `contrastCheck.pages` defines fixed extension representatives; one page per discovered layout is also selected. Every selected path logs its reason. The JSON report preserves those reasons in `meta.selection.reasons`. Unknown bases still use the broad fallback, and new source pages are always included.
 
 `contrastCheck.maxDurationMs` defaults to 600000 (ten minutes total, across all pages, schemes and states). The underlying CLI accepts `--max-duration-ms`; its config key is `maxDurationMs`. Since 0.5.3 the soft `budgetMs` stops first and carries pages over. Hitting the hard limit before the first page finishes is a failed, incomplete audit, even with `failOn: none`; the successful baseline is not advanced. Browser cleanup allows up to five additional seconds. For a deliberate bulk edit, increase the budget explicitly instead of silently truncating changed pages.
+
+

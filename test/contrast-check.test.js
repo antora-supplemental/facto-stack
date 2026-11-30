@@ -1,7 +1,7 @@
 'use strict'
 const { test } = require('node:test')
 const assert = require('node:assert/strict')
-const { normalize, args, gating, DEFAULTS } = require('../lib/contrast-check')
+const { normalize, args, gating, supportsViewCheck, DEFAULTS } = require('../lib/contrast-check')
 
 test('contrast-check is on by default: dark + dynamic states fail, search states', () => {
   const c = normalize(undefined)
@@ -69,4 +69,39 @@ test('soft budget defaults to 85% of the total limit, can be turned off, and sel
  const a = args('/s', { ...normalize(undefined), pages: ['a.html'], selectionFile: '/b/selection.json' }, '/pb')
  assert.ok(a.join(' ').includes('--budget-ms 510000') && a.join(' ').includes('--selection /b/selection.json') && !a.includes('--pages'))
  assert.ok(!args('/s', normalize({ budgetMs: 0 }), '/pb').includes('--budget-ms'))
+})
+
+
+
+test('supportsViewCheck is true for contrast-check 0.5.0 and later', () => {
+  assert.equal(supportsViewCheck({ version: '0.4.3' }), false)
+  assert.equal(supportsViewCheck({ version: '0.5.0' }), true)
+  assert.equal(supportsViewCheck({ version: '1.0.0' }), true)
+})
+
+test('view-check options are passed only when contrast-check is 0.5.0+', () => {
+  const c = normalize({ engine: 'auto', viewCheckBin: '/bin/view-check', includeAdvisory: true, exceptions: 'site.kdl' })
+  const legacy = args('/s', c, '/pb', '/tmp/r.json', { supportsViewCheck: false }).join(' ')
+  assert.ok(!legacy.includes('--engine'))
+  assert.ok(!legacy.includes('--exceptions'))
+  assert.ok(!legacy.includes('--fail-scope'))
+  const a = args('/s', c, '/pb', '/tmp/r.json', { supportsViewCheck: true })
+  const s = a.join(' ')
+  assert.ok(s.includes('--engine auto'))
+  assert.ok(s.includes('--view-check-bin /bin/view-check'))
+  assert.ok(s.includes('--include-advisory'))
+  assert.ok(s.includes('--fail-scope dark-and-states'))
+  assert.ok(a.some((x) => String(x).endsWith('contrast-check.suppress.json')))
+  assert.ok(a.some((x) => String(x).endsWith('contrast-check.legacy-light.kdl')))
+  assert.ok(!a.some((x) => String(x).endsWith('contrast-check.exceptions.kdl')), 'default KDL is not also passed, to avoid double-waiving')
+  assert.ok(a.includes('--exceptions') && s.includes('site.kdl'))
+  const all = args('/s', normalize({ failScope: 'all' }), '/pb', null, { supportsViewCheck: true }).join(' ')
+  assert.ok(all.includes('--fail-scope all'))
+  assert.ok(!all.includes('contrast-check.legacy-light.kdl'))
+})
+
+test('default suppressions stay on the JSON file when view-check is unavailable', () => {
+  const a = args('/s', normalize(undefined), '/pb', null, { supportsViewCheck: false })
+  assert.ok(a.some((x) => String(x).endsWith('contrast-check.suppress.json')))
+  assert.ok(!a.includes('--exceptions'))
 })

@@ -1,0 +1,3 @@
+exceptions {
+    waive "*" id="facto-legacy-light" mode="light" state="default" reason="Migration guard: Facto's default failScope is dark-and-states. Light-mode static findings are reported through this waiver and do not fail the build. Dark mode and dynamic states still block. Set contrastCheck.failScope to all to drop this waiver."
+}
