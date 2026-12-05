@@ -1,6 +1,15 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-05
+
+=== v0.5.4 SoftNav 404 and component-boundary fix
+
+* Fix the sidebar staying empty for the rest of the visit after a 404 page: SoftNav kept the empty 404 sidebar on the next click. Pins `chassis-compose-v0.1.5` (`soft-nav-v0.1.4`), which loads the page for real when it crosses into or out of a 404, leaves an empty sidebar, or switches component or version on a plain hub.
+* Component detection now accounts for sites served under a subpath such as `/docs/`, so cross-component links on those hubs no longer keep the previous component's sidebar. Relative sidebar and header links no longer drift after a soft swap (a second sidebar click could land on a 404). Ctrl, Shift and middle clicks open normally, and redirects and failed fetches fall back to a normal load.
+* The 0.1 event API (`SoftNav.on`, `soft-nav:*`, `doc-nav:loaded`) is unchanged, so page TOC, search scope, math and themed SVG rebinding keep working.
+* The same fix shipped on the 0.3 line as v0.3.2.
+
 == 2026-11-25
 
 === v0.5.3 contrast budget with carry-over
