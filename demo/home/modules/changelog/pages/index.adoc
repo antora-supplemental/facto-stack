@@ -3,6 +3,10 @@
 
 == 2026-12-05
 
+=== v0.5.5 search results and icons after soft navigation
+
+* Fix search results opening a 404 after a soft navigation to a deeper page. Lunr writes result links relative to the page that first loaded, so after moving from `/docs/home/` to `/docs/home/blog/` a hit such as `../densor/main/` pointed at `/docs/home/densor/main/`. Pins `chassis-compose-v0.1.6` (`soft-nav-v0.1.5`), which rewrites search result links and the favicon links against the page that first loaded. The favicon no longer 404s after a soft navigation either.
+
 === v0.5.4 SoftNav 404 and component-boundary fix
 
 * Fix the sidebar staying empty for the rest of the visit after a 404 page: SoftNav kept the empty 404 sidebar on the next click. Pins `chassis-compose-v0.1.5` (`soft-nav-v0.1.4`), which loads the page for real when it crosses into or out of a 404, leaves an empty sidebar, or switches component or version on a plain hub.
