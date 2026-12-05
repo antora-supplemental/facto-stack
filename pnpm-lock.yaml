@@ -117,13 +117,13 @@ importers:
         specifier: ^0.18.1
         version: 0.18.1(@asciidoctor/core@2.2.9)
     devDependencies:
-      '@dev-centr/mermaid-svg-css-vars':
+      '@dev-centr/plantuml-svg-css-vars':
+        specifier: github:dev-centr/plantuml-svg-css-vars#v0.1.3
+        version: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/d8795c5d18bbe9ef172260d6b9e401ff8f4d7f55
+      '@devcentr/mermaid-svg-css-vars':
         specifier: 0.1.2
         version: 0.1.2
-      '@dev-centr/plantuml-svg-css-vars':
-        specifier: github:dev-centr/plantuml-svg-css-vars#v0.1.2
-        version: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/9f7c54b60b41609140edd418a3a4062fb39fa9a0
-      '@dev-centr/themed-svg':
+      '@devcentr/themed-svg':
         specifier: 0.1.1
         version: 0.1.1
       '@mermaid-js/mermaid-cli':
@@ -203,8 +203,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/09c718be3ef938609a4c619d333e3bc7429d0d99#path:packages/shared':
-    resolution: {path: packages/shared, tarball: https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/09c718be3ef938609a4c619d333e3bc7429d0d99}
+  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared':
+    resolution: {path: packages/shared, tarball: https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a}
     version: 0.1.0
     engines: {node: '>=18'}
 
@@ -477,24 +477,24 @@ packages:
   '@chevrotain/types@11.1.2':
     resolution: {integrity: sha512-U+HFai5+zmJCkK86QsaJtoITlboZHBqrVketcO2ROv865xfCMSFpELQoz1GkX5GzME8pTa+3kbKrZHQtI0gdbw==}
 
-  '@dev-centr/mermaid-svg-css-vars@0.1.2':
-    resolution: {integrity: sha512-XRpbCIGhcWTfAovb0I7JlV2EsJOEn/dJd3RVQSiVFVGbsweMmj1qOZ8ozmmQSNVo+y2eSJFDQEynjUUQgkofOg==}
+  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/d8795c5d18bbe9ef172260d6b9e401ff8f4d7f55':
+    resolution: {tarball: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/d8795c5d18bbe9ef172260d6b9e401ff8f4d7f55}
+    version: 0.1.3
     engines: {node: '>=20'}
     hasBin: true
 
-  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/9f7c54b60b41609140edd418a3a4062fb39fa9a0':
-    resolution: {tarball: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/9f7c54b60b41609140edd418a3a4062fb39fa9a0}
-    version: 0.1.2
+  '@devcentr/mermaid-svg-css-vars@0.1.2':
+    resolution: {integrity: sha512-46f/xS5VllUwXNjO2cFjLy+t81rAM5Oq0+2UVipIoC2ihPGvsZGe9FBgs6QDY16R16b1mflw0buCzKzbOFMYYg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@dev-centr/themed-svg@0.1.1':
-    resolution: {integrity: sha512-hBZH3BKQErb3HRHOVUGL5mxPy6IHZ3EHMH0w4LoHtN+zmlj+wXC5ErVm5r0eTc8+IHN7OTjvaUMF+ZPhoNIMZA==}
+  '@devcentr/themed-svg@0.1.1':
+    resolution: {integrity: sha512-OfOJXw0adhc2/wDI540uIj44c+Jl+/qKf35bvERkQcdUc6G27aDQNYKEENqqfu0f33/HutJykxUn+DUTSs6QDg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@dev-centr/themed-svg@0.2.3':
-    resolution: {integrity: sha512-mEd90oVCPTj3Bj8wSQ9gKgJdHiM6JDbGYlVyM5sm0RZJYkwStDk8bM0RQ/fq0P4263nN96qHxlk0zPYrMs0E3Q==}
+  '@devcentr/themed-svg@0.2.3':
+    resolution: {integrity: sha512-Iw4Uh90Vv4Ro8iJTF5b6mGa7ttK5L0yHWMZSDew9qQ3+lhR29xU85wsTbEjHAAvHQxMqyHtTw7BSbB8o2H30lg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2098,11 +2098,11 @@ snapshots:
     dependencies:
       js-yaml: 4.1.1
 
-  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/09c718be3ef938609a4c619d333e3bc7429d0d99#path:packages/shared': {}
+  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared': {}
 
   '@antora-supplemental/diagram-lightbox@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/ada000d1e93ca9c25559fffd0116a12558e1f1b8#path:packages/diagram-lightbox(@antora/site-generator@3.1.15)':
     dependencies:
-      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/09c718be3ef938609a4c619d333e3bc7429d0d99#path:packages/shared
+      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared
     optionalDependencies:
       '@antora/site-generator': 3.1.15
 
@@ -2136,7 +2136,7 @@ snapshots:
 
   '@antora-supplemental/mermaid-client@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/ada000d1e93ca9c25559fffd0116a12558e1f1b8#path:packages/mermaid-client(@antora/site-generator@3.1.15)':
     dependencies:
-      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/09c718be3ef938609a4c619d333e3bc7429d0d99#path:packages/shared
+      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared
     optionalDependencies:
       '@antora/site-generator': 3.1.15
 
@@ -2361,15 +2361,15 @@ snapshots:
 
   '@chevrotain/types@11.1.2': {}
 
-  '@dev-centr/mermaid-svg-css-vars@0.1.2':
+  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/d8795c5d18bbe9ef172260d6b9e401ff8f4d7f55':
     dependencies:
-      '@dev-centr/themed-svg': 0.1.1
+      '@devcentr/themed-svg': 0.2.3
 
-  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/9f7c54b60b41609140edd418a3a4062fb39fa9a0':
+  '@devcentr/mermaid-svg-css-vars@0.1.2':
     dependencies:
-      '@dev-centr/themed-svg': 0.2.3
+      '@devcentr/themed-svg': 0.1.1
 
-  '@dev-centr/themed-svg@0.1.1':
+  '@devcentr/themed-svg@0.1.1':
     dependencies:
       '@xmldom/xmldom': 0.8.15
       color-name: 2.1.1
@@ -2378,7 +2378,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       saxes: 6.0.0
 
-  '@dev-centr/themed-svg@0.2.3':
+  '@devcentr/themed-svg@0.2.3':
     dependencies:
       '@xmldom/xmldom': 0.8.15
       color-name: 2.1.1

@@ -598,7 +598,7 @@
 
 === Theme-aware diagram adapters (compose)
 
-* Document `@dev-centr/mermaid-svg-css-vars` and `@dev-centr/plantuml-svg-css-vars` as the recommended post-Kroki Themed SVG path for dark-mode figures.
+* Document `@devcentr/mermaid-svg-css-vars` and `@dev-centr/plantuml-svg-css-vars` as the recommended post-Kroki Themed SVG path for dark-mode figures.
 * Emphasize compose/recommend — do not fork those adapters into antora-supplemental.
 
 == 2026-09-11
@@ -614,7 +614,7 @@
 
 * Add `examples/supplemental-ui/css/site-themed-svg.css` with light+dark `--themed-svg-antora-facto-*` host vars matching example manifests so dark mode works after host upgrade.
 * Wire supplemental UI in `examples/minimal-playbook.yml` and load the stylesheet from `footer-content.hbs`.
-* Debt: regenerate Mermaid host SVGs with `@dev-centr/themed-svg@0.2.2` to clear residual `fill:…!important` rules.
+* Debt: regenerate Mermaid host SVGs with `@devcentr/themed-svg@0.2.2` to clear residual `fill:…!important` rules.
 
 
 === page-context Audience role label (0.6.2)
