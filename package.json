@@ -1,6 +1,6 @@
 {
   "name": "@antora-supplemental/facto-stack",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "private": true,
   "description": "Facto Antora compose pack: the Valentus theme plus Lunr search with an Ask omnibox, Kroki and Mermaid diagrams with a lightbox, STEM math, page-context keywords, and diagnostics (link validation, orphan, stale-page and nav-drift checks) (and 20 more features)",
   "antoraRegistry": {
@@ -47,9 +47,9 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "@antora-supplemental/light-dark-mode": "github:antora-supplemental/antora-ui-chassis#light-dark-mode-v0.1.3&path:packages/light-dark-mode",
+    "@antora-supplemental/light-dark-mode": "github:antora-supplemental/antora-ui-chassis#light-dark-mode-v0.1.4&path:packages/light-dark-mode",
     "@antora-supplemental/antora-search-chat": "github:antora-supplemental/antora-search-chat#v0.1.26",
-    "@antora-supplemental/contrast-check": "github:antora-supplemental/antora-ui-chassis#contrast-check-v0.4.3&path:packages/contrast-check",
+    "@antora-supplemental/contrast-check": "github:antora-supplemental/antora-ui-chassis#contrast-check-v0.5.0&path:packages/contrast-check",
     "@antora-supplemental/incremental": "github:antora-supplemental/antora-incremental#v0.1.0",
     "@antora-supplemental/asciidoctor-emoji-literals": "github:antora-supplemental/asciidoctor-emoji-literals#main",
     "@antora-supplemental/build-stack": "github:antora-supplemental/build-stack#main",
@@ -72,7 +72,7 @@
     "@antora-supplemental/link-registry": "github:antora-supplemental/link-registry#v0.1.1",
     "@antora-supplemental/page-edit": "github:antora-supplemental/page-edit#v0.3.3",
     "@antora-supplemental/playbook-pin-auditor": "github:antora-supplemental/playbook-pin-auditor#v0.1.1",
-    "@antora-supplemental/site-nav-tree": "github:antora-supplemental/site-nav-tree#v0.6.14",
+    "@antora-supplemental/site-nav-tree": "github:antora-supplemental/site-nav-tree#v0.6.15",
     "@antora-supplemental/soft-nav-page-toc": "github:antora-supplemental/soft-nav-page-toc#v0.1.9",
     "@antora-supplemental/chassis-compose": "github:antora-supplemental/antora-ui-chassis#chassis-compose-v0.1.6&path:packages/chassis-compose",
     "@antora-supplemental/stale-page": "github:antora-supplemental/stale-page#v0.1.1",

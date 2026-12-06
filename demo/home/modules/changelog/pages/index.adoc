@@ -3,6 +3,13 @@
 
 == 2026-12-05
 
+=== v0.5.6 Contrast Check 0.5.0, theme switch and nav tree fixes
+
+* Pins Contrast Check `contrast-check-v0.5.0`. It can evaluate collected measurements with the optional `ui-check` engine (`--engine auto|ui-check|builtin`, `--ui-check-bin`, `--ui-check-profiles`); the previous `view-check` names still work as aliases. Without the binary the built-in checks run exactly as before. The Facto wrapper passes these options through and keeps the chassis contrast check on for every color scheme.
+* Pins `light-dark-mode-v0.1.4`: the page stays interactive during the theme switch (CSS cross-fade by default), a rejected view transition no longer raises an unhandled error, and a saved theme survives a hidden document or the back-forward cache.
+* Pins `site-nav-tree#v0.6.15`: keeps the owning component root open on pages that are not in its nav, recovers the current path after Antora's own nav script resets it, restores horizontal scroll, and fixes the Home freeze after a soft navigation. The forest nav stays off by default.
+* The demo loads the Valentus `v4.3.4` bundle, where the header logo and site title behave like links instead of buttons.
+
 === v0.5.5 search results and icons after soft navigation
 
 * Fix search results opening a 404 after a soft navigation to a deeper page. Lunr writes result links relative to the page that first loaded, so after moving from `/docs/home/` to `/docs/home/blog/` a hit such as `../densor/main/` pointed at `/docs/home/densor/main/`. Pins `chassis-compose-v0.1.6` (`soft-nav-v0.1.5`), which rewrites search result links and the favicon links against the page that first loaded. The favicon no longer 404s after a soft navigation either.

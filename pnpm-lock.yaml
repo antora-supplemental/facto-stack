@@ -27,8 +27,8 @@ importers:
         specifier: github:antora-supplemental/antora-ui-chassis#chassis-compose-v0.1.6&path:packages/chassis-compose
         version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/c6192952c41b0b124b59f76e092fd480c137bea4#path:packages/chassis-compose(@antora/site-generator@3.1.15)
       '@antora-supplemental/contrast-check':
-        specifier: github:antora-supplemental/antora-ui-chassis#contrast-check-v0.4.3&path:packages/contrast-check
-        version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/1f3c0d8b4b4c29fe3a46437e35276640a3bf5ff5#path:packages/contrast-check
+        specifier: github:antora-supplemental/antora-ui-chassis#contrast-check-v0.5.0&path:packages/contrast-check
+        version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check
       '@antora-supplemental/deep-link-contracts':
         specifier: github:antora-supplemental/deep-link-contracts#v0.1.1
         version: https://codeload.github.com/antora-supplemental/deep-link-contracts/tar.gz/1e44a79d2d17c9106dab9660da181039ae701ae6
@@ -48,8 +48,8 @@ importers:
         specifier: github:antora-supplemental/antora-incremental#v0.1.0
         version: https://codeload.github.com/antora-supplemental/antora-incremental/tar.gz/09255e09c430d31cad5bbdce8e79cb23ee22d4b3(@antora/site-generator@3.1.15)
       '@antora-supplemental/light-dark-mode':
-        specifier: github:antora-supplemental/antora-ui-chassis#light-dark-mode-v0.1.3&path:packages/light-dark-mode
-        version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ad8107b19fce482d7ae7197700e443329b587f56#path:packages/light-dark-mode
+        specifier: github:antora-supplemental/antora-ui-chassis#light-dark-mode-v0.1.4&path:packages/light-dark-mode
+        version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/light-dark-mode
       '@antora-supplemental/link-registry':
         specifier: github:antora-supplemental/link-registry#v0.1.1
         version: https://codeload.github.com/antora-supplemental/link-registry/tar.gz/456896669725772ef9e3018f66fbbf83c8928f2f(@antora/site-generator@3.1.15)
@@ -87,8 +87,8 @@ importers:
         specifier: github:antora-supplemental/related-docs#v0.1.0
         version: https://codeload.github.com/antora-supplemental/related-docs/tar.gz/94bd566fc5a721f16adaad40d98662e40bae3a34(@antora/site-generator@3.1.15)
       '@antora-supplemental/site-nav-tree':
-        specifier: github:antora-supplemental/site-nav-tree#v0.6.14
-        version: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/43df10059ad95a25e7a740ca5394fcde91ca5314(@antora/site-generator@3.1.15)
+        specifier: github:antora-supplemental/site-nav-tree#v0.6.15
+        version: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/1804a65882630d6de60965f7a5f16acc01c02b3f(@antora/site-generator@3.1.15)
       '@antora-supplemental/soft-nav-page-toc':
         specifier: github:antora-supplemental/soft-nav-page-toc#v0.1.9
         version: https://codeload.github.com/antora-supplemental/soft-nav-page-toc/tar.gz/a3c96d4a7a6f0781fc0e84c94aeb1d4d62408d9e(@antora/site-generator@3.1.15)
@@ -191,9 +191,9 @@ packages:
     resolution: {path: packages/color-scheme, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481}
     version: 0.5.3
 
-  '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/1f3c0d8b4b4c29fe3a46437e35276640a3bf5ff5#path:packages/contrast-check':
-    resolution: {path: packages/contrast-check, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/1f3c0d8b4b4c29fe3a46437e35276640a3bf5ff5}
-    version: 0.4.3
+  '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check':
+    resolution: {path: packages/contrast-check, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0}
+    version: 0.5.0
     engines: {node: '>=20'}
     hasBin: true
 
@@ -241,9 +241,9 @@ packages:
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
 
-  '@antora-supplemental/light-dark-mode@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ad8107b19fce482d7ae7197700e443329b587f56#path:packages/light-dark-mode':
-    resolution: {path: packages/light-dark-mode, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ad8107b19fce482d7ae7197700e443329b587f56}
-    version: 0.1.3
+  '@antora-supplemental/light-dark-mode@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/light-dark-mode':
+    resolution: {path: packages/light-dark-mode, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0}
+    version: 0.1.4
 
   '@antora-supplemental/link-registry@https://codeload.github.com/antora-supplemental/link-registry/tar.gz/456896669725772ef9e3018f66fbbf83c8928f2f':
     resolution: {tarball: https://codeload.github.com/antora-supplemental/link-registry/tar.gz/456896669725772ef9e3018f66fbbf83c8928f2f}
@@ -351,9 +351,9 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/43df10059ad95a25e7a740ca5394fcde91ca5314':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/43df10059ad95a25e7a740ca5394fcde91ca5314}
-    version: 0.6.14
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/1804a65882630d6de60965f7a5f16acc01c02b3f':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/1804a65882630d6de60965f7a5f16acc01c02b3f}
+    version: 0.6.15
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
@@ -2086,7 +2086,7 @@ snapshots:
 
   '@antora-supplemental/color-scheme@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481#path:packages/color-scheme': {}
 
-  '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/1f3c0d8b4b4c29fe3a46437e35276640a3bf5ff5#path:packages/contrast-check':
+  '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check':
     dependencies:
       axe-core: 4.14.0
       playwright-core: 1.64.1
@@ -2116,7 +2116,7 @@ snapshots:
     dependencies:
       '@antora/site-generator': 3.1.15
 
-  '@antora-supplemental/light-dark-mode@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ad8107b19fce482d7ae7197700e443329b587f56#path:packages/light-dark-mode':
+  '@antora-supplemental/light-dark-mode@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/light-dark-mode':
     dependencies:
       '@antora-supplemental/color-scheme': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481#path:packages/color-scheme
 
@@ -2177,7 +2177,7 @@ snapshots:
     optionalDependencies:
       '@antora/site-generator': 3.1.15
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/43df10059ad95a25e7a740ca5394fcde91ca5314(@antora/site-generator@3.1.15)':
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/1804a65882630d6de60965f7a5f16acc01c02b3f(@antora/site-generator@3.1.15)':
     dependencies:
       '@antora/site-generator': 3.1.15
 
