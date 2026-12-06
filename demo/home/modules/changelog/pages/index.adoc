@@ -1,6 +1,14 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-06
+
+=== v0.5.9 keyword links, fragment re-anchor, and Valentus 4.3.7
+
+* Pins `page-context#v0.8.0`. Keyword landing pages list articles with page-relative hrefs so they stay on the site when the hub is served under a path such as `/docs`. Article titles no longer show literal HTML tags.
+* Pins `chassis-compose-v0.1.9` (`soft-nav-v0.1.8`). A soft navigation to a deep heading on a page with late-loading diagrams stays on that heading after the images finish expanding.
+* The demo loads the Valentus `v4.3.7` bundle, which applies the same 12px header pad to direct hash loads as TOC clicks, and follows late image layout so a deep fragment stays under the heading.
+
 == 2026-12-05
 
 === v0.5.8 same-page heading jumps
