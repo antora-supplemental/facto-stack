@@ -3,6 +3,11 @@
 
 == 2026-12-06
 
+=== v0.5.10 fragment jumps after a late load and smooth scrolling
+
+* Pins `chassis-compose-v0.1.10` (`soft-nav-v0.1.9`). A soft navigation to a deep heading keeps the re-anchor watch armed when the page uses smooth scrolling, so late image layout still lines the heading up under the sticky header.
+* The demo loads the Valentus `v4.3.8` bundle, which no longer sends a soft-nav fragment back to the top when the window `load` event fires after diagrams finish. Direct hash loads still use the same 12px header pad as TOC clicks.
+
 === v0.5.9 keyword links, fragment re-anchor, and Valentus 4.3.7
 
 * Pins `page-context#v0.8.0`. Keyword landing pages list articles with page-relative hrefs so they stay on the site when the hub is served under a path such as `/docs`. Article titles no longer show literal HTML tags.
