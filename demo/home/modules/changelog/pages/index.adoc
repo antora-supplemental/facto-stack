@@ -3,6 +3,11 @@
 
 == 2026-12-05
 
+=== v0.5.7 saved theme after Back and unlisted pages in the sidebar
+
+* Pins `light-dark-mode-v0.1.5`: a page restored from the back-forward cache, refocused, or edited in another tab picks up the saved theme choice instead of showing the stale one. The correction is applied without animation.
+* Pins `chassis-compose-v0.1.7` (`soft-nav-v0.1.6`): a soft navigation to a page that is not listed in the sidebar (a changelog detail, proposal or keyword page) no longer leaves the previous page marked as current.
+
 === v0.5.6 Contrast Check 0.5.0, theme switch and nav tree fixes
 
 * Pins Contrast Check `contrast-check-v0.5.0`. It can evaluate collected measurements with the optional `ui-check` engine (`--engine auto|ui-check|builtin`, `--ui-check-bin`, `--ui-check-profiles`); the previous `view-check` names still work as aliases. Without the binary the built-in checks run exactly as before. The Facto wrapper passes these options through and keeps the chassis contrast check on for every color scheme.
