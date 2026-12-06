@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T04:59:22.709Z",
+  "updated": "2026-12-06T08:06:23.214Z",
   "product": "@antora-supplemental/facto-stack",
-  "latest": "0.5.7",
+  "latest": "0.5.8",
   "lines": {
     "0": {
       "tag": "v0",
-      "current": "0.5.7",
+      "current": "0.5.8",
       "git_pin": "github:antora-supplemental/facto-stack#v0",
       "line": "0"
     },
@@ -30,7 +30,7 @@
     },
     "0.5": {
       "tag": "v0.5",
-      "current": "0.5.7",
+      "current": "0.5.8",
       "git_pin": "github:antora-supplemental/facto-stack#v0.5",
       "line": "0.5"
     }
