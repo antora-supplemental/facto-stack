@@ -3,6 +3,11 @@
 
 == 2026-12-05
 
+=== v0.5.8 same-page heading jumps
+
+* Pins `chassis-compose-v0.1.8` (`soft-nav-v0.1.7`). A same-page heading or TOC hash no longer re-fetches the article or scrolls back to the top. A soft navigation to a URL with a fragment scrolls to that heading, with clearance for the sticky header.
+* The demo loads the Valentus `v4.3.6` bundle, which reserves the sticky header height for fragment jumps (including when the header is temporarily scrolled away) and rebinds hash clicks after a soft navigation.
+
 === Demo Valentus 4.3.5
 
 * The demo loads the Valentus `v4.3.5` bundle. Hash URLs and in-article heading links no longer throw on pages without a Default UI toolbar, and themed SVG images upgrade again after a soft navigation.
