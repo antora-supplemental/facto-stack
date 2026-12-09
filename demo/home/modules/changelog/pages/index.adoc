@@ -1,6 +1,14 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-08
+
+=== v0.5.11 dynamic glossary section bar and UiBus nav sync
+
+* Pins `@antora-supplemental/glossary` **v0.2.0**: hides individual term pages from the static nav tree (listing only active starting sections), renders a horizontal clickable section bar on glossary pages, loads sections and term definitions lazily from `_data/sections/*.json` and `_data/terms/*.json` with `history.pushState` route updates, and coordinates transient term reveal over `UiBus`.
+* Pins `site-nav-tree#v0.6.16`: temporarily reveals active hidden child pages under their parent nav node via `UiBus` (`nav:route` / `nav.transient`) without persisting the expansion, and cleans up on navigation away.
+* Pins `chassis-compose-v0.1.11` (`soft-nav-v0.1.10`): coordinates in-page `pushState` routes (`nav:route`) and `popstate` claims (`nav:popstate`) on `UiBus`.
+
 == 2026-12-06
 
 === v0.5.10 fragment jumps after a late load and smooth scrolling
