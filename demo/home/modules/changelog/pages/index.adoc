@@ -3,6 +3,10 @@
 
 == 2026-12-08
 
+=== v0.5.12 glossary breadcrumb and section tile contrast fix
+
+* Pins `@antora-supplemental/glossary` **v0.2.1**: restores the `Glossary` breadcrumb link on term pages, keeps `--cs-ink` contrast on section bar rectangles, and strips inline AsciiDoc bold/code markup from summary text.
+
 === v0.5.11 dynamic glossary section bar and UiBus nav sync
 
 * Pins `@antora-supplemental/glossary` **v0.2.0**: hides individual term pages from the static nav tree (listing only active starting sections), renders a horizontal clickable section bar on glossary pages, loads sections and term definitions lazily from `_data/sections/*.json` and `_data/terms/*.json` with `history.pushState` route updates, and coordinates transient term reveal over `UiBus`.

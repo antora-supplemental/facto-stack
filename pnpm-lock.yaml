@@ -42,8 +42,8 @@ importers:
         specifier: link:.
         version: 'link:'
       '@antora-supplemental/glossary':
-        specifier: github:antora-supplemental/antora-glossary#v0.2.0
-        version: https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/02ef8d16a96e1f0b40959054e0f8f155122765c2
+        specifier: github:antora-supplemental/antora-glossary#v0.2.1
+        version: https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/4a658997991c957c5fd03e60bc58f976b38c4185
       '@antora-supplemental/incremental':
         specifier: github:antora-supplemental/antora-incremental#v0.1.0
         version: https://codeload.github.com/antora-supplemental/antora-incremental/tar.gz/09255e09c430d31cad5bbdce8e79cb23ee22d4b3(@antora/site-generator@3.1.15)
@@ -228,9 +228,9 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/glossary@https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/02ef8d16a96e1f0b40959054e0f8f155122765c2':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/02ef8d16a96e1f0b40959054e0f8f155122765c2}
-    version: 0.2.0
+  '@antora-supplemental/glossary@https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/4a658997991c957c5fd03e60bc58f976b38c4185':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/4a658997991c957c5fd03e60bc58f976b38c4185}
+    version: 0.2.1
     engines: {node: '>=18'}
 
   '@antora-supplemental/incremental@https://codeload.github.com/antora-supplemental/antora-incremental/tar.gz/09255e09c430d31cad5bbdce8e79cb23ee22d4b3':
@@ -2114,7 +2114,7 @@ snapshots:
     optionalDependencies:
       '@antora/site-generator': 3.1.15
 
-  '@antora-supplemental/glossary@https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/02ef8d16a96e1f0b40959054e0f8f155122765c2':
+  '@antora-supplemental/glossary@https://codeload.github.com/antora-supplemental/antora-glossary/tar.gz/4a658997991c957c5fd03e60bc58f976b38c4185':
     dependencies:
       '@antora-supplemental/ui-bus': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/e4377eea3a2efd64e9ced403d41c55ce5ce93e07#path:packages/ui-bus
 
