@@ -1,6 +1,14 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-09
+
+=== v0.5.13 inline glossary expansion, flush-left alignment, and reserved ToC column
+
+* Pins `@antora-supplemental/glossary` **v0.3.0**: expands extended term details inline beneath their short description without duplicating the opening paragraph, renders non-self glossary cross-links inside summaries in muted underlined body ink, enforces flush-left alignment across all glossary hierarchy levels, and keeps direct term pages in full Glossary context.
+* Pins `@antora-supplemental/soft-nav-page-toc` **v0.1.10**: reserves the desktop ToC column cleanly via `.is-empty` on pages without headings, honors Antora's lowercased `injectscript: false` option, and listens to `UiBus` `nav:loaded`.
+* The demo loads Valentus `v4.3.9`, which reserves `--valentus-toc-width` across all desktop pages so layout columns do not shift when a page lacks a Table of Contents.
+
 == 2026-12-08
 
 === v0.5.12 glossary breadcrumb and section tile contrast fix

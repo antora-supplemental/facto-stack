@@ -1,6 +1,6 @@
 {
   "name": "@antora-supplemental/facto-stack",
-  "version": "0.5.12",
+  "version": "0.5.13",
   "private": true,
   "description": "Facto Antora compose pack: the Valentus theme plus Lunr search with an Ask omnibox, Kroki and Mermaid diagrams with a lightbox, STEM math, page-context keywords, and diagnostics (link validation, orphan, stale-page and nav-drift checks) (and 20 more features)",
   "antoraRegistry": {
@@ -55,7 +55,7 @@
     "@antora-supplemental/build-stack": "github:antora-supplemental/build-stack#main",
     "@antora-supplemental/deep-link-contracts": "github:antora-supplemental/deep-link-contracts#v0.1.1",
     "@antora-supplemental/diagram-lightbox": "github:antora-supplemental/antora-diagram-engines#diagram-lightbox-v0.2.2&path:packages/diagram-lightbox",
-    "@antora-supplemental/glossary": "github:antora-supplemental/antora-glossary#v0.2.1",
+    "@antora-supplemental/glossary": "github:antora-supplemental/antora-glossary#v0.3.0",
     "@antora-supplemental/extension-lister": "github:antora-supplemental/extension-lister#v0.1.0",
     "@antora-supplemental/facto-stack": "link:.",
     "@antora-supplemental/antora-local-content-sources": "github:antora-supplemental/antora-local-content-sources#v0.2.12",
@@ -73,7 +73,7 @@
     "@antora-supplemental/page-edit": "github:antora-supplemental/page-edit#v0.3.3",
     "@antora-supplemental/playbook-pin-auditor": "github:antora-supplemental/playbook-pin-auditor#v0.1.1",
     "@antora-supplemental/site-nav-tree": "github:antora-supplemental/site-nav-tree#v0.6.16",
-    "@antora-supplemental/soft-nav-page-toc": "github:antora-supplemental/soft-nav-page-toc#v0.1.9",
+    "@antora-supplemental/soft-nav-page-toc": "github:antora-supplemental/soft-nav-page-toc#v0.1.10",
     "@antora-supplemental/chassis-compose": "github:antora-supplemental/antora-ui-chassis#chassis-compose-v0.1.11&path:packages/chassis-compose",
     "@antora-supplemental/stale-page": "github:antora-supplemental/stale-page#v0.1.1",
     "@antora-supplemental/triage-ux-kit": "github:antora-supplemental/triage-ux-kit#v0.1.0",
