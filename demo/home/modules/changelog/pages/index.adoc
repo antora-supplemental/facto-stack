@@ -3,6 +3,10 @@
 
 == 2026-12-12
 
+=== v0.5.15 nav top scrollbar stays put while dragging
+
+* Pins `@antora-supplemental/site-nav-tree` **v0.6.18**: the top proxy horizontal scrollbar is now a fixed element outside the scrolled box, so dragging its thumb right scrolls the nav tree right and the thumb stays under the pointer instead of sliding left with the proxy's own scroll offset.
+
 === v0.5.14 nav filter backdrop, top scrollbar, wrapping titles
 
 * Pins `@antora-supplemental/site-nav-tree` **v0.6.17**: the nav filter bar is opaque in light and dark and covers the slit above the nav tree, and a proxy horizontal scrollbar sits under the filter so deeper nav levels stay reachable while the tree scrolls vertically.
