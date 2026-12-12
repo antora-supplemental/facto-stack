@@ -56,7 +56,7 @@ jobs:
           fi
 
   notify-hubs:
-    needs: release
+    needs: update
     uses: antora-supplemental/.github/.github/workflows/docs-hub-extension-dispatch.yml@main
     with:
       release: v${{ inputs.version }}
