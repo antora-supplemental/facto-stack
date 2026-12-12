@@ -87,8 +87,8 @@ importers:
         specifier: github:antora-supplemental/related-docs#v0.1.0
         version: https://codeload.github.com/antora-supplemental/related-docs/tar.gz/94bd566fc5a721f16adaad40d98662e40bae3a34(@antora/site-generator@3.1.15)
       '@antora-supplemental/site-nav-tree':
-        specifier: github:antora-supplemental/site-nav-tree#v0.6.16
-        version: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/a5eb05db9ac82f1d8788e4d35b9343c5a8b1c520(@antora/site-generator@3.1.15)
+        specifier: github:antora-supplemental/site-nav-tree#v0.6.17
+        version: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/9c9428ba0b033f6e50636e2be2eecc59271dd831(@antora/site-generator@3.1.15)
       '@antora-supplemental/soft-nav-page-toc':
         specifier: github:antora-supplemental/soft-nav-page-toc#v0.1.10
         version: https://codeload.github.com/antora-supplemental/soft-nav-page-toc/tar.gz/a1d118d3346a6406e80db611c2b108faed4ce078(@antora/site-generator@3.1.15)
@@ -351,9 +351,9 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/a5eb05db9ac82f1d8788e4d35b9343c5a8b1c520':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/a5eb05db9ac82f1d8788e4d35b9343c5a8b1c520}
-    version: 0.6.16
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/9c9428ba0b033f6e50636e2be2eecc59271dd831':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/9c9428ba0b033f6e50636e2be2eecc59271dd831}
+    version: 0.6.17
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
@@ -2183,7 +2183,7 @@ snapshots:
     optionalDependencies:
       '@antora/site-generator': 3.1.15
 
-  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/a5eb05db9ac82f1d8788e4d35b9343c5a8b1c520(@antora/site-generator@3.1.15)':
+  '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/9c9428ba0b033f6e50636e2be2eecc59271dd831(@antora/site-generator@3.1.15)':
     dependencies:
       '@antora/site-generator': 3.1.15
 

@@ -1,6 +1,13 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-12
+
+=== v0.5.14 nav filter backdrop, top scrollbar, wrapping titles
+
+* Pins `@antora-supplemental/site-nav-tree` **v0.6.17**: the nav filter bar is opaque in light and dark and covers the slit above the nav tree, and a proxy horizontal scrollbar sits under the filter so deeper nav levels stay reachable while the tree scrolls vertically.
+* The demo loads Valentus **v4.3.10**: content-area page titles wrap onto new lines instead of ending in an ellipsis, and on desktop the Source line shares the row with the left-aligned reading-width control.
+
 == 2026-12-09
 
 === v0.5.13 inline glossary expansion, flush-left alignment, and reserved ToC column
