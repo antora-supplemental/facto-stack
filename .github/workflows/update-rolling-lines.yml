@@ -54,3 +54,11 @@ jobs:
             git commit -m "chore: update supported-lines.json for v${{ inputs.version }}"
             git push origin main
           fi
+
+  notify-hubs:
+    needs: release
+    uses: antora-supplemental/.github/.github/workflows/docs-hub-extension-dispatch.yml@main
+    with:
+      release: v${{ inputs.version }}
+    secrets:
+      DOCS_DISPATCH_TOKEN: ${{ secrets.DOCS_DISPATCH_TOKEN }}
