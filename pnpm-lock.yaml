@@ -353,7 +353,7 @@ packages:
 
   '@antora-supplemental/site-nav-tree@https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/8e9af0b0462921e954685f01de840cb6dca17a01':
     resolution: {tarball: https://codeload.github.com/antora-supplemental/site-nav-tree/tar.gz/8e9af0b0462921e954685f01de840cb6dca17a01}
-    version: 0.6.17
+    version: 0.6.18
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
