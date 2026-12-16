@@ -1,6 +1,13 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-16
+
+=== v0.5.16 nav-typology horizontal scroll & mobile search dock z-index
+
+* Pins `@antora-supplemental/nav-typology` **v0.1.13**: drops the `overflow-x: hidden` override on `nav.nav-menu` and restores `white-space: nowrap` on nav labels so long or deeply nested rows scroll horizontally with edge fades instead of being clipped by `nav-typology.css`.
+* Pins `@antora-supplemental/antora-search-chat` **v0.1.27**: layers the mobile floating search dock (`--valentus-search-mobile-dock-z: 15`, dropping to `0` when `html.is-clipped--nav` is active) below the mobile nav drawer (`z-index: 25`) so the dock no longer paints over open mobile navigation items.
+
 == 2026-12-12
 
 === v0.5.15 nav top scrollbar stays put while dragging
