@@ -18,8 +18,8 @@ importers:
         specifier: github:antora-supplemental/article-zones#v0.1.1
         version: https://codeload.github.com/antora-supplemental/article-zones/tar.gz/98739f9cac349b014eee96da0eef4d23cfa8709c(@antora/site-generator@3.1.15)
       '@antora-supplemental/asciidoctor-emoji-literals':
-        specifier: github:antora-supplemental/asciidoctor-emoji-literals#main
-        version: git+https://git@github.com:antora-supplemental/asciidoctor-emoji-literals.git#8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
+        specifier: git+https://github.com/antora-supplemental/asciidoctor-emoji-literals.git#main
+        version: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
       '@antora-supplemental/build-stack':
         specifier: github:antora-supplemental/build-stack#main
         version: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.15)
@@ -117,12 +117,12 @@ importers:
         specifier: ^0.18.1
         version: 0.18.1(@asciidoctor/core@2.2.9)
     devDependencies:
-      '@dev-centr/plantuml-svg-css-vars':
-        specifier: github:dev-centr/plantuml-svg-css-vars#v0.1.3
-        version: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/984fcf909a9df841aabd84444f879481ccb83a74
       '@devcentr/mermaid-svg-css-vars':
         specifier: 0.1.2
         version: 0.1.2
+      '@devcentr/plantuml-svg-css-vars':
+        specifier: github:dev-centr/plantuml-svg-css-vars#v0.1.4
+        version: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/b30ea57339fe6eccc88ed2fd525e277b93d7cd88
       '@devcentr/themed-svg':
         specifier: 0.1.1
         version: 0.1.1
@@ -163,8 +163,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@antora-supplemental/asciidoctor-emoji-literals@git+https://git@github.com:antora-supplemental/asciidoctor-emoji-literals.git#8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4':
-    resolution: {commit: 8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4, repo: git@github.com:antora-supplemental/asciidoctor-emoji-literals.git, type: git}
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4}
     version: 0.1.0
     peerDependencies:
       '@asciidoctor/core': '>=2.2 <4.0'
@@ -481,14 +481,14 @@ packages:
   '@chevrotain/types@11.1.2':
     resolution: {integrity: sha512-U+HFai5+zmJCkK86QsaJtoITlboZHBqrVketcO2ROv865xfCMSFpELQoz1GkX5GzME8pTa+3kbKrZHQtI0gdbw==}
 
-  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/984fcf909a9df841aabd84444f879481ccb83a74':
-    resolution: {tarball: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/984fcf909a9df841aabd84444f879481ccb83a74}
-    version: 0.1.3
+  '@devcentr/mermaid-svg-css-vars@0.1.2':
+    resolution: {integrity: sha512-46f/xS5VllUwXNjO2cFjLy+t81rAM5Oq0+2UVipIoC2ihPGvsZGe9FBgs6QDY16R16b1mflw0buCzKzbOFMYYg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@devcentr/mermaid-svg-css-vars@0.1.2':
-    resolution: {integrity: sha512-46f/xS5VllUwXNjO2cFjLy+t81rAM5Oq0+2UVipIoC2ihPGvsZGe9FBgs6QDY16R16b1mflw0buCzKzbOFMYYg==}
+  '@devcentr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/b30ea57339fe6eccc88ed2fd525e277b93d7cd88':
+    resolution: {tarball: https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/b30ea57339fe6eccc88ed2fd525e277b93d7cd88}
+    version: 0.1.4
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2072,7 +2072,7 @@ snapshots:
     dependencies:
       js-yaml: 4.3.2
 
-  '@antora-supplemental/asciidoctor-emoji-literals@git+https://git@github.com:antora-supplemental/asciidoctor-emoji-literals.git#8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
     dependencies:
       '@asciidoctor/core': 2.2.9
       asciidoctor-emoji: 0.5.0(@asciidoctor/core@2.2.9)
@@ -2369,13 +2369,13 @@ snapshots:
 
   '@chevrotain/types@11.1.2': {}
 
-  '@dev-centr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/984fcf909a9df841aabd84444f879481ccb83a74':
-    dependencies:
-      '@devcentr/themed-svg': 0.2.3
-
   '@devcentr/mermaid-svg-css-vars@0.1.2':
     dependencies:
       '@devcentr/themed-svg': 0.1.1
+
+  '@devcentr/plantuml-svg-css-vars@https://codeload.github.com/dev-centr/plantuml-svg-css-vars/tar.gz/b30ea57339fe6eccc88ed2fd525e277b93d7cd88':
+    dependencies:
+      '@devcentr/themed-svg': 0.2.3
 
   '@devcentr/themed-svg@0.1.1':
     dependencies:
