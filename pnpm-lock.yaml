@@ -23,6 +23,9 @@ importers:
       '@antora-supplemental/build-stack':
         specifier: github:antora-supplemental/build-stack#main
         version: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.15)
+      '@antora-supplemental/changelog-aggregator':
+        specifier: github:antora-supplemental/changelog-aggregator#v0.1.1
+        version: https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/3f8347d8026832b0f67f14458d0a120be18f9531(@antora/site-generator@3.1.15)
       '@antora-supplemental/chassis-compose':
         specifier: github:antora-supplemental/antora-ui-chassis#chassis-compose-v0.1.11&path:packages/chassis-compose
         version: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/462e2838ade191a9698defa3fcd9f3f662d7e297#path:packages/chassis-compose(@antora/site-generator@3.1.15)
@@ -176,6 +179,16 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
+
+  '@antora-supplemental/changelog-aggregator@https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/3f8347d8026832b0f67f14458d0a120be18f9531':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/3f8347d8026832b0f67f14458d0a120be18f9531}
+    version: 0.1.1
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@antora/site-generator': '>=3.1.0'
+    peerDependenciesMeta:
+      '@antora/site-generator':
+        optional: true
 
   '@antora-supplemental/chassis-compose@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/462e2838ade191a9698defa3fcd9f3f662d7e297#path:packages/chassis-compose':
     resolution: {path: packages/chassis-compose, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/462e2838ade191a9698defa3fcd9f3f662d7e297}
@@ -2079,6 +2092,12 @@ snapshots:
 
   '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.15)':
     dependencies:
+      '@antora/site-generator': 3.1.15
+
+  '@antora-supplemental/changelog-aggregator@https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/3f8347d8026832b0f67f14458d0a120be18f9531(@antora/site-generator@3.1.15)':
+    dependencies:
+      js-yaml: 4.3.2
+    optionalDependencies:
       '@antora/site-generator': 3.1.15
 
   '@antora-supplemental/chassis-compose@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/462e2838ade191a9698defa3fcd9f3f662d7e297#path:packages/chassis-compose(@antora/site-generator@3.1.15)':
