@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { plantumlSequenceBindings } from '@dev-centr/plantuml-svg-css-vars'
+import { plantumlSequenceBindings } from '@devcentr/plantuml-svg-css-vars'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const name = 'lightbox-compose'
@@ -10,7 +10,7 @@ const sourcePath = join(root, 'demo/home/modules/ROOT/diagrams', `${name}.puml`)
 const imageDir = join(root, 'demo/home/modules/ROOT/images/diagrams')
 const manifestPath = join(imageDir, `${name}.theme.json`)
 const hostCssPath = join(root, 'demo/supplemental-ui/css/site-themed-svg.css')
-const adapter = join(root, 'node_modules/@dev-centr/plantuml-svg-css-vars/bin/plantuml-svg-css-vars.js')
+const adapter = join(root, 'node_modules/@devcentr/plantuml-svg-css-vars/bin/plantuml-svg-css-vars.js')
 const check = process.argv.includes('--check')
 
 const palettes = {
