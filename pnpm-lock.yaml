@@ -12,17 +12,17 @@ importers:
         specifier: github:antora-supplemental/antora-local-content-sources#v0.2.12
         version: https://codeload.github.com/antora-supplemental/antora-local-content-sources/tar.gz/66a29aa524961b4038f31d37e1a37e8eb0970770
       '@antora-supplemental/antora-search-chat':
-        specifier: github:antora-supplemental/antora-search-chat#v0.1.27
-        version: https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/0191859dec4fb22bea4f58787946fc7b9d31b88f(@antora/lunr-extension@1.0.0-alpha.13)
+        specifier: github:antora-supplemental/antora-search-chat#v0.2.0
+        version: https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/5069da34230c8ab80aaee7d808842fcc2a032197(@antora/lunr-extension@1.0.0-alpha.13)
       '@antora-supplemental/article-zones':
         specifier: github:antora-supplemental/article-zones#v0.1.1
         version: https://codeload.github.com/antora-supplemental/article-zones/tar.gz/98739f9cac349b014eee96da0eef4d23cfa8709c(@antora/site-generator@3.1.15)
       '@antora-supplemental/asciidoctor-emoji-literals':
         specifier: git+https://github.com/antora-supplemental/asciidoctor-emoji-literals.git#main
-        version: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
+        version: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
       '@antora-supplemental/build-stack':
         specifier: github:antora-supplemental/build-stack#main
-        version: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.15)
+        version: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a(@antora/site-generator@3.1.15)
       '@antora-supplemental/changelog-aggregator':
         specifier: github:antora-supplemental/changelog-aggregator#v0.1.2
         version: https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/727e207a775f14e7c0e96750b430e3687323cb12(@antora/site-generator@3.1.15)
@@ -146,9 +146,9 @@ packages:
     version: 0.2.12
     engines: {node: '>=18'}
 
-  '@antora-supplemental/antora-search-chat@https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/0191859dec4fb22bea4f58787946fc7b9d31b88f':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/0191859dec4fb22bea4f58787946fc7b9d31b88f}
-    version: 0.1.27
+  '@antora-supplemental/antora-search-chat@https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/5069da34230c8ab80aaee7d808842fcc2a032197':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/5069da34230c8ab80aaee7d808842fcc2a032197}
+    version: 0.2.0
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/lunr-extension': '>=1.0.0-alpha.12'
@@ -166,15 +166,15 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4}
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563}
     version: 0.1.0
     peerDependencies:
       '@asciidoctor/core': '>=2.2 <4.0'
       asciidoctor-emoji: '>=0.5.0 <1.0.0'
 
-  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358}
+  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a}
     version: 0.1.2
     engines: {node: '>=18'}
     peerDependencies:
@@ -2073,7 +2073,7 @@ snapshots:
     dependencies:
       yaml: 2.9.1
 
-  '@antora-supplemental/antora-search-chat@https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/0191859dec4fb22bea4f58787946fc7b9d31b88f(@antora/lunr-extension@1.0.0-alpha.13)':
+  '@antora-supplemental/antora-search-chat@https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/5069da34230c8ab80aaee7d808842fcc2a032197(@antora/lunr-extension@1.0.0-alpha.13)':
     dependencies:
       '@antora/lunr-extension': 1.0.0-alpha.13
 
@@ -2085,12 +2085,12 @@ snapshots:
     dependencies:
       js-yaml: 4.3.2
 
-  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
     dependencies:
       '@asciidoctor/core': 2.2.9
       asciidoctor-emoji: 0.5.0(@asciidoctor/core@2.2.9)
 
-  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.15)':
+  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a(@antora/site-generator@3.1.15)':
     dependencies:
       '@antora/site-generator': 3.1.15
 

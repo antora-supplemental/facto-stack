@@ -1,3 +1,4 @@
 exceptions {
     waive "contrast-aa" id="facto-search-input-boundary" node="#search-input" expires="2027-01-31" reason="The Valentus search compound draws the field boundary on .valentus-search-compound, not on #search-input; its rim (#acced2 light, #3a4454 dark) is under 3:1 and changing it alters light mode. Follow-up: raise the rim in antora-search-chat."
+    waive "focus-visible" id="facto-search-input-focus-delegated" node="#search-input" expires="2027-06-30" reason="The Valentus search compound delegates focus indication to .valentus-search-compound:focus-within:has(#search-input:focus) (accent border + outer ring) and intentionally removes the inner #search-input focus outline. Follow-up: teach contrast-check/ui-check to recognize ancestor :focus-within focus rings."
 }
