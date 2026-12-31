@@ -1,6 +1,12 @@
 = Changelog
 :toclevels: 3
 
+== 2026-12-31
+
+=== v0.5.20 atomic synchronized light/dark switch
+
+* Pins `@antora-supplemental/light-dark-mode` **v0.1.6**: switches light/dark mode atomically in a single frame via `html.light-dark-mode-switching` (`transition: none` default), eliminating the 480+ paint-animation hitch and desynced widget transition speeds (nav filter, docs|wiki switcher, policy button) while preserving hover/focus transitions.
+
 == 2026-12-16
 
 === v0.5.16 nav-typology horizontal scroll & mobile search dock z-index
